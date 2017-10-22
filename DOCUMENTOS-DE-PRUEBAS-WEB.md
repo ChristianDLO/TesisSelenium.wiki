@@ -1,3 +1,5 @@
 # **Pruebas para web utilizando tres Herramientas las cuales son Selenium TestNG y integrador Jenkins**
 
 El proceso de desarrollo de software describe la vida de un producto de software desde su concepción hasta su entrega, utilización y mantenimiento, el proceso de prueba describe la forma en que el producto de software debe ser probado.
+
+Un producto software se puede considerar un producto de calidad si cumple con todos los requisitos de usuario, software y requisitos implícitos. Tales como que el sistema se comporte de la forma esperada, que la interacción con otros sistemas o elementos externos sea la adecuada, que sea robusto, que cumpla ciertos parámetros de rendimiento, etc. verificar que el producto desarrollado cumple todos estos requisitos, es la finalidad de las pruebas. Sin ninguna duda, la fase de pruebas incide de forma directa en la calidad, seguridad, eficiencia, corrección y completitud del producto software desarrollado.
